@@ -1,7 +1,13 @@
 {
   "addons": {
     "droply@techfuzz.com": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.0.1",
+          "update_link": "https://github.com/techfuzz/droply-updates/releases/download/v1.0.1/fdbbe8dae86640f4aa9f-1.0.1.xpi",
+          "update_hash": "sha256:aef4b6ed8ad980b101a78925bc0450be4e9aec8883c64e5722cf28735d9c781b"
+        }
+      ]
     }
   }
 }
